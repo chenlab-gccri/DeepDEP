@@ -1,0 +1,20 @@
+metadata_version: 1
+name: 'DeepDEP: deep learning of a cancer dependency map using cancer genomics'
+description: Genome-wide loss-of-function screens have revealed genes essential for cancer cell proliferation, called cancer dependencies. It remains challenging to link cancer dependencies to the molecular compositions of cancer cells, or to unscreened cell lines and further to tumors. DeepDEP is a deep learning model that predicts cancer dependencies using integrative genomic profiles. It employs unsupervised pretraining that captures unlabeled tumor genomic representations to improve the learning of cancer dependencies. An R package, Prep4DeepDEP, is available at GitHub to generate the input genomic and gene fingerprint data from user’s genomic datasets.
+tags:
+- Deep learning
+- Cancer dependency map
+- Cancer genomics
+authors:
+- name: Yu-Chiao Chiu
+  affiliations:
+  - name: University of Texas Health Science Center, San Antonio
+- name: Yufei Huang
+  affiliations:
+  - name: University of Texas at San Antonio
+- name: Yidong Chen
+  affiliations:
+  - name: University of Texas Health Science Center, San Antonio
+corresponding_contributor:
+  name: Yidong Chen
+  email: ChenY8@uthscsa.edu
